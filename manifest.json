@@ -4,8 +4,12 @@
     "version": "1.0",
     "manifest_version": 3,
     "permissions": ["activeTab", "scripting"],
+    "web_accessible_resources": [{
+        "resources": ["content/solver.js"],
+        "matches": ["https://www.nytimes.com/*"]
+    }],
     "action": {
     "default_popup": "popup.html",
-    "default_icon": "icons/default.webp"
+    "default_icon": "icons/default.png"
     }
 }
