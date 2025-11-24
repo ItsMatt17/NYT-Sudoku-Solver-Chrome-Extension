@@ -1,0 +1,11 @@
+{
+    "name": "NYT Game Solver",
+    "description": "A simple plugin used to programmatically solve NYT's most popular games",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["activeTab", "scripting"],
+    "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/default.webp"
+    }
+}
