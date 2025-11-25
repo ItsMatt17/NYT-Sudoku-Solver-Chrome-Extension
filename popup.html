@@ -3,10 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HELLO</title>
 </head>
 <body>
-    <button id="solve">SOLVE</button>
+
+    <p>
+        <span id="icon" class="inactive">●</span>
+        <span id="status-text">Game is inactive!</span>
+    </p>
+    <button id="solve">
+        <span class="shadow"></span>
+        <span class="edge"></span>
+        <span id="solve-text" class="front text">Solve</span>
+    </button>
     <script src="./popup.js" type="module"></script>
+    <link rel="stylesheet" href="./styles.css">
 </body>
 </html>

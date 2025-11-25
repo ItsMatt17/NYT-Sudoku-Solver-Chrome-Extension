@@ -5,7 +5,7 @@
     "manifest_version": 3,
     "permissions": ["activeTab", "scripting"],
     "web_accessible_resources": [{
-        "resources": ["content/solver.js"],
+        "resources": ["scripts/solver.js"],
         "matches": ["https://www.nytimes.com/*"]
     }],
     "action": {
